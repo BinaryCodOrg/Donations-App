@@ -21,7 +21,7 @@ import UsamaFaheem from "./Components/UsamaFaheemAhmed/UsamaFaheem";
 function App() {
   return (
     <div className="container-fluid p-0 m-0">
-      <BrowserRouter>
+      <BrowserRouter basename="/Donations-App">
         {/* Top Bar */}
         <TopBar />
 
